@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Public food-ordering site. Keep admin/dashboard paths out of indexing.
+Disallow: /admin
