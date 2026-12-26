@@ -1,0 +1,33 @@
+# ---- Python (backend) ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+ruff_cache/
+*.db
+dev.db
+.env
+.env.*
+!.env.example
+
+# ---- Node / frontend ----
+node_modules/
+dist/
+.vite/
+*.local
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ---- Misc ----
+*.log
+coverage/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts

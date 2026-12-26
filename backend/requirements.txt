@@ -1,0 +1,16 @@
+# Mahalaxmi Multi Cuisine — FastAPI backend dependencies
+# Install:  pip install -r requirements.txt
+
+fastapi>=0.110,<1.0
+uvicorn[standard]>=0.29
+SQLAlchemy>=2.0,<3.0
+pydantic>=2.6
+pydantic-settings>=2.2
+psycopg[binary]>=3.1          # Postgres driver (Supabase). Unused on local SQLite.
+bcrypt>=4.1
+PyJWT>=2.8
+python-multipart>=0.0.9       # form login for admin
+email-validator>=2.1          # for pydantic EmailStr
+httpx>=0.27                   # for tests
+alembic>=1.13               # database migrations
+pywebpush>=2.0  # Web Push (VAPID)
